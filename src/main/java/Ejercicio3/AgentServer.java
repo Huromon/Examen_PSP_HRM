@@ -100,6 +100,7 @@ public class AgentServer {
                     break;
                 }
                 case "EXIT": {
+                    salida.println("desconectado del servidor");
                     socket.close();
                     break;
                 }

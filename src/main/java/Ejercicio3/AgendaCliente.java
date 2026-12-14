@@ -27,7 +27,7 @@ public class AgendaCliente {
                     if (respuesta == null) break;
                     System.out.println(respuesta);
                     if (comando.equalsIgnoreCase("EXIT")){
-                        System.out.println("desconectado del servidor");
+
                         break;}
                 }
             }
